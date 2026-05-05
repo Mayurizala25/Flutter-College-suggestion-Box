@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "427878814210",
+    "project_id": "college-suggestion-box-73ed6",
+    "storage_bucket": "college-suggestion-box-73ed6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:427878814210:android:cf50345043c1b61a5a0d1b",
+        "android_client_info": {
+          "package_name": "com.example.suggestion_box"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxOljFBbaFsNl-eJ0_ivFy2QrJYlprzRU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

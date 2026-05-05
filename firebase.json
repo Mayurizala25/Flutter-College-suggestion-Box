@@ -1,0 +1,27 @@
+{
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "college-suggestion-box-73ed6",
+          "appId": "1:427878814210:android:cf50345043c1b61a5a0d1b",
+          "fileOutput": "android/app/google-services.json"
+        }
+      }
+    },
+    "dart": {
+      "lib/firebase_options.dart": {
+        "projectId": "college-suggestion-box-73ed6",
+        "configurations": {
+          "android": "1:427878814210:android:cf50345043c1b61a5a0d1b",
+          "web": "1:427878814210:web:fe11e502f00fb85f5a0d1b",
+          "windows": "1:427878814210:web:4bc823f7a7edc6095a0d1b"
+        }
+      }
+    }
+  }
+}
